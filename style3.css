@@ -1,0 +1,143 @@
+/* CSS EKSTERNAL - PERSONAL PROFILE SOFIATUN NABILA
+   Tema: hutan dan air terjun */
+
+:root {
+    --hutan: #14453d;
+    --air: #0f766e;
+    --muda: #99f6e4;
+    --latar: #f0f7f4;
+    --putih: #ffffff;
+    --teks: #1f2d2a;
+    --abu: #4b5f5a;
+    --garis: #d3e6df;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--latar);
+    color: var(--teks);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: var(--hutan);
+}
+
+/* HEADER */
+.site-header {
+    padding: 56px 8%;
+    background: linear-gradient(160deg, var(--hutan), var(--air));
+}
+.site-header h1 {
+    margin: 0;
+    color: var(--putih);
+    font-size: clamp(32px, 5vw, 58px);
+    line-height: 1.2;
+}
+.small-heading, .header-subtitle { color: var(--muda); margin: 8px 0; }
+
+/* MAIN */
+main { width: 84%; max-width: 1050px; margin: 56px auto; }
+
+/* PROFIL */
+body .intro {
+    background: var(--putih);
+    border: 1px solid var(--garis);
+    border-radius: 20px;
+    padding: 36px;
+    margin-bottom: 64px;
+}
+.profile-layout { display: flex; align-items: center; gap: 44px; }
+.photo-wrapper { width: 270px; flex-shrink: 0; text-align: center; }
+.profile-photo {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 140px 140px 14px 14px; /* bentuk lengkung */
+    border: 6px solid var(--garis);
+}
+.profile-information { flex: 1; }
+.profile-information h2 { margin: 0; font-size: clamp(28px, 4vw, 42px); line-height: 1.3; }
+body #profile-name { color: var(--hutan); }
+body .highlight { color: var(--air); font-weight: 600; }
+.section-label, .photo-caption, .detail-item span {
+    color: var(--air);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.nickname { color: var(--abu); }
+.profile-details, .intro-description { border-top: 1px solid var(--garis); padding-top: 20px; }
+.intro-description { margin-top: 36px; }
+.detail-item { margin-bottom: 14px; }
+.detail-item p { margin: 0; }
+.intro-description p, .content-card p { color: var(--abu); text-align: justify; }
+
+/* SECTION */
+.content-section { margin-bottom: 64px; }
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+.section-heading h2 { margin: 0; font-size: 28px; line-height: 1.3; }
+.section-heading .section-label { margin: 0; }
+.section-number {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--hutan);
+    color: var(--putih);
+    font-size: 20px;
+}
+
+/* KARTU */
+.content-card {
+    background: var(--putih);
+    border: 1px solid var(--garis);
+    border-left: 5px solid var(--air);
+    border-radius: 12px;
+    padding: 28px 34px;
+    margin-bottom: 18px;
+}
+.content-card h3 { margin-top: 0; font-size: 21px; }
+.content-card p:last-child { margin-bottom: 0; }
+
+/* FOOTER */
+.site-footer {
+    background: var(--hutan);
+    text-align: center;
+    padding: 56px 20px;
+}
+.site-footer h2 { color: var(--putih); font-size: 42px; margin: 4px 0 12px; }
+.site-footer p { color: #d1ebe4; margin: 5px; }
+.site-footer .section-label { color: var(--muda); }
+.site-footer .copyright {
+    border-top: 1px solid #2b6158;
+    padding-top: 20px;
+    margin-top: 28px;
+    font-size: 12px;
+}
+
+/* HP DAN TABLET */
+@media screen and (max-width: 700px) {
+    main { width: 92%; margin: 32px auto; }
+    body .intro { padding: 22px; }
+    .profile-layout { flex-direction: column; gap: 24px; }
+    .photo-wrapper { width: 220px; }
+    .profile-photo { height: 280px; }
+    .profile-information { width: 100%; }
+    .content-card { padding: 22px; }
+    .intro-description p, .content-card p { text-align: left; }
+}
